@@ -1,0 +1,15 @@
+{
+  "name": "deepseek-coder",
+  "version": "1.0.0",
+  "description": "Code snippet extractor using DeepSeek-Coder via Ollama",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "author": "Bob Bass",
+  "license": "ISC",
+  "packageManager": "pnpm@10.23.0",
+  "dependencies": {
+    "tsx": "^4.19.0"
+  }
+}
